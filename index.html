@@ -1,0 +1,32 @@
+<!DOCTYPE html>
+<html lang="zh">
+<head>
+    <meta charset="UTF-8">
+    <title>KIM'S TERMINAL</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <style>
+        body { background-color: #0a0a0a; color: #00ff41; font-family: 'Courier New', Courier, monospace; }
+        .cursor { border-right: 2px solid #00ff41; animation: blink 1s infinite; }
+        @keyframes blink { 0%, 50% { border-color: transparent; } 100% { border-color: #00ff41; } }
+    </style>
+</head>
+<body class="p-10">
+    <div class="max-w-2xl mx-auto border border-[#00ff41] p-6 shadow-[0_0_15px_rgba(0,255,65,0.2)]">
+        <div class="mb-4 text-xs opacity-50">SYSTEM STATUS: ONLINE</div>
+        <h1 class="text-2xl mb-6">Welcome to <span class="cursor">Kim_Terminal</span></h1>
+        
+        <div class="grid grid-cols-1 gap-4">
+            <a href="https://sub2.zheyaliang.workers.dev/" class="block p-3 border border-[#00ff41] hover:bg-[#00ff41] hover:text-black transition-all">
+                > 执行订阅转换程序
+            </a>
+            <a href="https://github.com/jiemingliang" class="block p-3 border border-[#00ff41] hover:bg-[#00ff41] hover:text-black transition-all">
+                > 访问源码仓库
+            </a>
+        </div>
+        
+        <div class="mt-10 text-xs">
+            [LOG] 成功连接至 Cloudflare 边缘网络...
+        </div>
+    </div>
+</body>
+</html>
